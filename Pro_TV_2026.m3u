@@ -1,0 +1,99 @@
+#EXTM3U
+
+# --- ١. قنوات رياضية ---
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8QG9vWp.png" group-title="الرياضة",beIN SPORTS News
+https://beinsports-news-stream.cdn.ngeniustv.net/out/v1/7998379477e64069919f20e78e639352/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zWzHq9x.png" group-title="الرياضة",العراقية الرياضية
+https://imn.bc.ercdn.net/imnsport/imnsport/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 1 HD
+https://alkass.mangomolo.com/alkassone/smil:alkassone.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 2 HD
+https://alkass.mangomolo.com/alkasstwo/smil:alkasstwo.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 3 HD
+https://alkass.mangomolo.com/alkassthree/smil:alkassthree.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D6P8O8K.png" group-title="الرياضة",أبو ظبي الرياضية 1
+https://admdn1.akamaized.net/hls/live/2014389/adsports1/playlist.m3u8
+#EXTINF:-1 group-title="الرياضة",دهوك سبورت
+https://duhokstream.net/live/duhok_sports/index.m3u8
+
+# --- ٢. قنوات كوردية ---
+#EXTINF:-1 group-title="كوردية",Kurdistan TV
+https://kurdistantv.net/live/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",Rudaw HD
+https://rudaw.net/live/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",Zagros TV
+https://zagros.tv/live/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",Waar TV
+https://waartv.net/live/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",Kurdistan 24
+https://kurdistan24.net/live/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",TRT Kurdi
+https://trt.asmn.stream/trtkurdi/playlist.m3u8
+#EXTINF:-1 group-title="كوردية",Kurdmax HD
+https://kurdmax.net/live/sorani.m3u8
+#EXTINF:-1 group-title="كوردية",AVA TV
+https://familyhls.avatv.live/hls/stream.m3u8
+
+# --- ٣. قنوات أطفال ---
+#EXTINF:-1 group-title="أطفال",Zarok TV
+https://zarok.tv/live/playlist.m3u8
+#EXTINF:-1 group-title="أطفال",Spacetoon
+https://spacetoon.streaming.com/live/playlist.m3u8
+#EXTINF:-1 group-title="أطفال",Cartoon Network Arabic
+https://cna.stream.com/live/playlist.m3u8
+#EXTINF:-1 group-title="أطفال",MBC 3
+https://mbc3-live.cdn.ngeniustv.net/out/v1/index.m3u8
+
+# --- ٤. قنوات وثائقية ---
+#EXTINF:-1 group-title="وثائقي",National Geographic Abu Dhabi
+https://admdn1.akamaized.net/hls/live/2014385/natgeo/playlist.m3u8
+#EXTINF:-1 group-title="وثائقي",Nat Geo Wild
+https://admdn1.akamaized.net/hls/live/2014386/wild/playlist.m3u8
+#EXTINF:-1 group-title="وثائقي",الجزيرة الوثائقية
+https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
+#EXTINF:-1 group-title="وثائقي",Documentary TV
+https://docstream.example/live/playlist.m3u8
+
+# --- ٥. قنوات دراما ---
+#EXTINF:-1 group-title="دراما",MBC 1
+https://mbc1-live.cdn.ngeniustv.net/out/v1/index.m3u8
+#EXTINF:-1 group-title="دراما",MBC 2
+https://mbc2-live.cdn.ngeniustv.net/out/v1/index.m3u8
+#EXTINF:-1 group-title="دراما",MBC 4
+https://mbc4-live.cdn.ngeniustv.net/out/v1/index.m3u8
+#EXTINF:-1 group-title="دراما",MBC Bollywood
+https://mbcbollywood-live.cdn.ngeniustv.net/out/v1/index.m3u8
+#EXTINF:-1 group-title="دراما",Zee Alwan
+https://zeealwan.stream/live/playlist.m3u8
+#EXTINF:-1 group-title="دراما",Zee Aflam
+https://zeeaflam.stream/live/playlist.m3u8
+#EXTINF:-1 group-title="دراما",أبو ظبي دراما
+https://admdn1.akamaized.net/hls/live/2014388/addrama/playlist.m3u8
+
+# --- ٦. قنوات إخبارية عربية ---
+#EXTINF:-1 group-title="أخبار",العراقية الإخبارية
+https://imn.bc.ercdn.net/imnnews/imnnews/playlist.m3u8
+#EXTINF:-1 group-title="أخبار",الشرقية
+https://sharqiya.net/live/playlist.m3u8
+#EXTINF:-1 group-title="أخبار",UTV Iraq
+https://utv.iq/live/playlist.m3u8
+#EXTINF:-1 group-title="أخبار",Sky News Arabia
+https://skynewsarabia.akamaized.net/hls/live/2014501/sna/playlist.m3u8
+#EXTINF:-1 group-title="أخبار",Al Arabiya Al Hadath
+https://live.alarabiya.net/alhadath/index.m3u8
+
+# --- ٧. أهم القنوات العالمية ---
+#EXTINF:-1 group-title="عالمي",BBC News (UK)
+https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/index.m3u8
+#EXTINF:-1 group-title="عالمي",France 24 English (FR)
+https://static.france24.com/live/f24_en.m3u8
+#EXTINF:-1 group-title="عالمي",DW English (DE)
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/master.m3u8
+#EXTINF:-1 group-title="عالمي",NHK World (JP)
+https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8
+#EXTINF:-1 group-title="عالمي",CNN International (US)
+https://cnn-hls.example/live/playlist.m3u8
+#EXTINF:-1 group-title="عالمي",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="عالمي",EuroNews English
+https://euronews-eng-p3-v7.hexaglobe.net/playlist.m3u8
