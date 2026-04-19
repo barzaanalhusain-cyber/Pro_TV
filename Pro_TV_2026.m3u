@@ -2,27 +2,29 @@
 
 # --- ١. قنوات رياضية ---
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8QG9vWp.png" group-title="الرياضة",beIN SPORTS News
-https://beinsports-news-stream.cdn.ngeniustv.net/out/v1/7998379477e64069919f20e78e639352/index.m3u8
+https://connect.bein.com/live/75.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zWzHq9x.png" group-title="الرياضة",العراقية الرياضية
-https://imn.bc.ercdn.net/imnsport/imnsport/playlist.m3u8
+https://karwan.tv/iraqia-sport/.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 1 HD
-https://alkass.mangomolo.com/alkassone/smil:alkassone.smil/playlist.m3u8
+https://shoof.alkass.net/live?ch=one.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 2 HD
-https://alkass.mangomolo.com/alkasstwo/smil:alkasstwo.smil/playlist.m3u8
+https://shoof.alkass.net/live?ch=two.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 3 HD
-https://alkass.mangomolo.com/alkassthree/smil:alkassthree.smil/playlist.m3u8
+https://shoof.alkass.net/live?ch=three.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KxS6T5X.png" group-title="الرياضة",الكاس 4 HD
+https://shoof.alkass.net/live?ch=four.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/D6P8O8K.png" group-title="الرياضة",أبو ظبي الرياضية 1
-https://admdn1.akamaized.net/hls/live/2014389/adsports1/playlist.m3u8
+https://starzplay.com/ar/live.m3u8
 #EXTINF:-1 group-title="الرياضة",دهوك سبورت
-https://duhokstream.net/live/duhok_sports/index.m3u8
+https://karwan.tv/duhok-tv-sport/.m3u8
 
 # --- ٢. قنوات كوردية ---
 #EXTINF:-1 group-title="كوردية",Kurdistan TV
-https://kurdistantv.net/live/playlist.m3u8
+https://kurdistantv.net/ku/live.m3u8
 #EXTINF:-1 group-title="كوردية",Rudaw HD
-https://rudaw.net/live/playlist.m3u8
+https://www.rudaw.net/sorani/onair/tv/live.m3u8
 #EXTINF:-1 group-title="كوردية",Zagros TV
-https://zagros.tv/live/playlist.m3u8
+https://karwan.tv/zagros-tv/.m3u8
 #EXTINF:-1 group-title="كوردية",Waar TV
 https://waartv.net/live/playlist.m3u8
 #EXTINF:-1 group-title="كوردية",Kurdistan 24
@@ -30,7 +32,7 @@ https://kurdistan24.net/live/playlist.m3u8
 #EXTINF:-1 group-title="كوردية",TRT Kurdi
 https://trt.asmn.stream/trtkurdi/playlist.m3u8
 #EXTINF:-1 group-title="كوردية",Kurdmax HD
-https://kurdmax.net/live/sorani.m3u8
+https://kurdmax.tv/live-stream?lang=ku.m3u8
 #EXTINF:-1 group-title="كوردية",AVA TV
 https://familyhls.avatv.live/hls/stream.m3u8
 
@@ -78,7 +80,7 @@ https://sharqiya.net/live/playlist.m3u8
 #EXTINF:-1 group-title="أخبار",UTV Iraq
 https://utv.iq/live/playlist.m3u8
 #EXTINF:-1 group-title="أخبار",Sky News Arabia
-https://skynewsarabia.akamaized.net/hls/live/2014501/sna/playlist.m3u8
+https://starzplay.com/ar/live.m3u8
 #EXTINF:-1 group-title="أخبار",Al Arabiya Al Hadath
 https://live.alarabiya.net/alhadath/index.m3u8
 
